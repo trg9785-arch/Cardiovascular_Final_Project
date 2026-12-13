@@ -1,0 +1,64 @@
+{
+  "policy_name": "Primary Analytical Plausibility Policy",
+  "random_seed": 42,
+  "bounds": {
+    "ap_hi_min": 70,
+    "ap_hi_max": 240,
+    "ap_lo_min": 40,
+    "ap_lo_max": 140,
+    "pulse_pressure_min": 15,
+    "height_min_cm": 125,
+    "height_max_cm": 220,
+    "weight_min_kg": 35.0,
+    "weight_max_kg": 200.0,
+    "bmi_min": 12.0,
+    "bmi_max": 65.0
+  },
+  "valid_categories": {
+    "gender": [
+      1,
+      2
+    ],
+    "cholesterol": [
+      1,
+      2,
+      3
+    ],
+    "gluc": [
+      1,
+      2,
+      3
+    ],
+    "smoke": [
+      0,
+      1
+    ],
+    "alco": [
+      0,
+      1
+    ],
+    "active": [
+      0,
+      1
+    ],
+    "cardio": [
+      0,
+      1
+    ]
+  },
+  "app_domain": {
+    "age_years_min": 29.0,
+    "age_years_max": 66.0,
+    "height_min_cm": 125,
+    "height_max_cm": 220,
+    "weight_min_kg": 35.0,
+    "weight_max_kg": 200.0,
+    "ap_hi_min": 70,
+    "ap_hi_max": 240,
+    "ap_lo_min": 40,
+    "ap_lo_max": 140,
+    "pulse_pressure_min": 15,
+    "bmi_min": 12.0,
+    "bmi_max": 65.0
+  }
+}
