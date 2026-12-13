@@ -1,0 +1,9 @@
+Rule,Condition,Classification,Gross_Flagged_N,Overlap_With_Prior_Steps_N,Net_Excluded_N,Remaining_N,Gross_CVD_Pct,Rationale
+1. Non-positive BP,ap_hi <= 0 or ap_lo <= 0,Validity Rule,29,0,29,69971,34.48,Zero or negative arterial pressure is physiologically impossible in living adults.
+2. Diastolic >= Systolic BP,ap_lo >= ap_hi,Validity Rule,1236,7,1229,68742,77.43,Diastolic pressure meeting or exceeding systolic pressure violates cardiac cycle mechanics; includes likely column swaps not silently repaired.
+"3. Systolic BP outside [70, 240] mmHg",ap_hi < 70 or ap_hi > 240,Analytical Plausibility Assumption,229,193,36,68706,51.97,"Captures missing/extra-zero keystroke errors (e.g., 12 or 16,020 mmHg); extreme ambulatory values near bounds are a deliberate exclusion boundary."
+"4. Diastolic BP outside [40, 140] mmHg",ap_lo < 40 or ap_lo > 140,Analytical Plausibility Assumption,1042,1000,42,68664,82.05,"Captures extra-zero diastolic errors (e.g., 800, 1,000, 11,000 mmHg) and sub-40 artifacts without dividing raw readings."
+5. Narrow Pulse Pressure (< 15 mmHg),0 < ap_hi - ap_lo < 15,Analytical Plausibility Assumption,81,5,76,68588,38.27,Very narrow pulse pressure in outpatient records indicates probable measurement or recording error.
+"6. Height outside [125, 220] cm",height < 125 or height > 220,Analytical Plausibility Assumption,88,4,84,68504,47.73,Excludes severe entry typos (55-124 cm) and 250 cm outlier that distort BMI; may underrepresent individuals with extreme short stature.
+"7. Weight outside [35, 200] kg",weight < 35 or weight > 200,Analytical Plausibility Assumption,20,3,17,68487,45.0,Excludes implausibly low adult weights (10-34 kg); raw maximum is 200.0 kg (0 records > 200 kg).
+"8. Derived BMI outside [12, 65] kg/m2",BMI < 12.0 or BMI > 65.0,Analytical Plausibility Assumption,56,47,9,68478,50.0,Removes discordant height-weight combinations yielding physically extreme BMI (3.5 to 298.7 kg/m2 raw).

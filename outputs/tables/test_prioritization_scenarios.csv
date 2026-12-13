@@ -1,0 +1,4 @@
+Capacity_Scenario_Pct,Records_Reviewed,Model_Cases_Captured,Random_Expected_Cases,Incremental_Cases_Over_Random,Precision_Pct,Capture_Rate_Recall_Pct,Lift_Over_Random,Score_Cutoff
+10,1370,1208,677.9,530.1,88.18,17.82,1.78,0.8474
+20,2739,2341,1355.4,985.6,85.47,34.54,1.73,0.8154
+30,4108,3431,2032.9,1398.1,83.52,50.63,1.69,0.7297

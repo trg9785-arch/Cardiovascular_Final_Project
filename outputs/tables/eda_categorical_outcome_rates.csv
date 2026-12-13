@@ -1,0 +1,33 @@
+Feature,Feature_Label,Category,N,Share_Of_Dev_Pct,CVD_Cases,CVD_Rate_Pct
+age_band,Age Band (Years),29-34,4,0.01,0,0.0
+age_band,Age Band (Years),35-39,1486,2.71,351,23.62
+age_band,Age Band (Years),40-44,6582,12.01,2023,30.74
+age_band,Age Band (Years),45-49,8953,16.34,3833,42.81
+age_band,Age Band (Years),50-54,13319,24.31,6102,45.81
+age_band,Age Band (Years),55-59,14378,26.25,8095,56.3
+age_band,Age Band (Years),60-64,10061,18.37,6707,66.66
+bmi_cat,WHO BMI Category,Underweight (<18.5),488,0.89,129,26.43
+bmi_cat,WHO BMI Category,Normal (18.5-24.9),20367,37.18,8160,40.06
+bmi_cat,WHO BMI Category,Overweight (25-29.9),19640,35.85,9924,50.53
+bmi_cat,WHO BMI Category,Class I Obese (30-34.9),9548,17.43,5705,59.75
+bmi_cat,WHO BMI Category,Class II Obese (35-39.9),3377,6.16,2250,66.63
+bmi_cat,WHO BMI Category,Class III Obese (40+),1363,2.49,943,69.19
+bp_cat,AHA 2017 BP Stage,Normal (<120 & <80),7552,13.79,1669,22.1
+bp_cat,AHA 2017 BP Stage,Elevated (120-129 & <80),2491,4.55,791,31.75
+bp_cat,AHA 2017 BP Stage,Stage 1 HTN (130-139 or 80-89),25957,47.38,9974,38.43
+bp_cat,AHA 2017 BP Stage,Stage 2 HTN (140-179 or 90-119),18005,32.87,14011,77.82
+bp_cat,AHA 2017 BP Stage,Crisis (>=180 or >=120),778,1.42,666,85.6
+cholesterol,Cholesterol Tier,1: Normal,41096,75.02,17891,43.53
+cholesterol,Cholesterol Tier,2: Above Normal,7410,13.53,4438,59.89
+cholesterol,Cholesterol Tier,3: Well Above Normal,6277,11.46,4782,76.18
+gluc,Glucose Tier,1: Normal,46639,85.13,22239,47.68
+gluc,Glucose Tier,2: Above Normal,4021,7.34,2339,58.17
+gluc,Glucose Tier,3: Well Above Normal,4123,7.53,2533,61.44
+gender,Coded Gender (Unmapped),Gender 1,35694,65.16,17541,49.14
+gender,Coded Gender (Unmapped),Gender 2,19089,34.84,9570,50.13
+smoke,Smoking Status,0: Non-smoker,49968,91.21,24835,49.7
+smoke,Smoking Status,1: Smoker,4815,8.79,2276,47.27
+alco,Alcohol Intake,0: Non-drinker,51852,94.65,25709,49.58
+alco,Alcohol Intake,1: Alcohol intake,2931,5.35,1402,47.83
+active,Physical Activity,0: Inactive,10716,19.56,5672,52.93
+active,Physical Activity,1: Physically active,44067,80.44,21439,48.65

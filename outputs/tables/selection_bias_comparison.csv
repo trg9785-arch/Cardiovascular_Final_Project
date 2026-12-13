@@ -1,0 +1,16 @@
+Metric,Retained_N68478,Excluded_N1522,Difference_Excl_Minus_Ret
+Record Count (N),68478.0,1522.0,-66956.0
+"CVD Prevalence (cardio=1, %)",49.49,71.68,22.19
+Age Mean (years),53.29,53.75,0.46
+Age Median (years),53.94,54.16,0.22
+Gender 2 Share (%),34.87,38.83,3.96
+Height Median (cm),165.0,164.0,-1.0
+Weight Median (kg),72.0,76.0,4.0
+BMI Median (kg/m2),26.35,28.33,1.98
+Systolic BP Median (mmHg),120.0,146.0,26.0
+Diastolic BP Median (mmHg),80.0,1000.0,920.0
+Cholesterol Tier >=2 (%),25.01,32.33,7.32
+Glucose Tier >=2 (%),14.98,17.41,2.43
+Smoking (%),8.8,9.33,0.53
+Alcohol Intake (%),5.34,7.23,1.89
+Physically Active (%),80.34,81.87,1.53
